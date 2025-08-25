@@ -12,6 +12,12 @@ class ProfileDash extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {
+          Navigator.of(context).canPop();
+        },
+        child: Icon(Icons.help),
+      ),
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         elevation: 0,

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:profile_dashboard/screens/profile_dash.dart';
 
 //import
 class SplashScreen extends StatelessWidget {
@@ -9,11 +10,13 @@ class SplashScreen extends StatelessWidget {
     return Scaffold(
         
         body: Container(
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-                colors: [
+          width: double.infinity,
+        
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [
                   Color(0xFFFFB871),
                    Color(0xFFFF6A6D),
                 ],
@@ -66,7 +69,11 @@ class SplashScreen extends StatelessWidget {
                         fontWeight: FontWeight.bold,
                       )),
                   onPressed: () {
-                    // Handle button press
+                    Navigator.of(context).pushReplacement(
+                      MaterialPageRoute(
+                        builder: (context) => ProfileDash(),
+                      ),
+                    );
                   },
                 )
               ],

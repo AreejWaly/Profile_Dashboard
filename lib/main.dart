@@ -9,7 +9,7 @@ void main() {
     MaterialApp(
       theme: ThemeData(textTheme: GoogleFonts.poppinsTextTheme()),
       debugShowCheckedModeBanner: false,
-      home: ProfileDash(),
+      home: SplashScreen(),
     ),
   );
 }

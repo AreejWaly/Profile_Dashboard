@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:profile_dashboard/helpers/constants.dart';
+import 'package:profile_dashboard/screens/ServiceScreen.dart';
+import 'package:profile_dashboard/widgets/service_widget.dart';
 
 class SectionWidget extends StatelessWidget {
   String title;
@@ -14,12 +16,22 @@ class SectionWidget extends StatelessWidget {
           title,
           style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
         ),
-        Text(
-          'ALL',
-          style: TextStyle(
-            fontSize: 16,
-            fontWeight: FontWeight.bold,
-            color: AppConstants.primaryColor,
+        GestureDetector(
+          onTap: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (context) => ServiceScreen(),
+              ),
+            );
+          },
+          child: Text(
+            'ALL',
+            style: TextStyle(
+              fontSize: 16,
+              fontWeight: FontWeight.bold,
+              color: AppConstants.primaryColor,
+            ),
           ),
         ),
       ],
